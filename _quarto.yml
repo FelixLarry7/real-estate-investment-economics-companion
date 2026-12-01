@@ -1,0 +1,30 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - resources/
+website:
+  title: "MetricScholar | REIE Companion"
+  site-url: https://felixlarry7.github.io/real-estate-investment-economics-companion/
+  navbar:
+    background: "#082b49"
+    foreground: "#ffffff"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: workbook.qmd
+        text: Investor workbook
+      - href: reproducibility.qmd
+        text: Reproducibility
+      - href: errata.qmd
+        text: Errata
+  page-footer:
+    left: "MetricScholar Press · Accra, Ghana"
+    right: "[Contact](mailto:books@metricscholar.com)"
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+execute:
+  enabled: false

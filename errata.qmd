@@ -1,0 +1,9 @@
+---
+title: "Errata and version history"
+---
+
+This is the first companion website staging version. No published errata release is claimed.
+
+Please report suspected errors to [books@metricscholar.com](mailto:books@metricscholar.com), including the book edition, chapter, section, equation or exhibit identifier, a description of the issue and supporting evidence. Do not submit confidential financial or personal information.
+
+Version-specific correction records and a Zenodo identifier will be added after verification.

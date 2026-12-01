@@ -1,0 +1,23 @@
+---
+title: "Investor workbook"
+---
+
+The original investor workbook is prepared for reader distribution. Public download activation is pending.
+
+| Worksheet | Function | Reading map |
+|---|---|---|
+| Investment review | Decision dashboard | Chapters 10–11, 30 |
+| Property DCF | Ten-year asset and equity appraisal | Chapters 10–11, 15 |
+| Mortgage | Amortisation and debt service | Chapters 14–15 |
+| Development | Dated development model | Chapters 19–20 |
+| Development finance | Debt and equity funding sequence | Chapters 19–20 |
+| Operations | Rent roll and collections | Chapters 21–23 |
+| Diligence | Evidence and document review | Chapters 26–30; Appendices D–E |
+| Risk register | Exposures, triggers and actions | Chapters 24–27; Appendix G |
+| ReadMe | Model instructions and boundaries | Start here |
+
+Open ReadMe, save a working copy, and change only indicated inputs. The Chapter 11 model is pre-tax and does not implement all Chapter 30 extensions.
+
+The publisher's recorded ChatGPT spreadsheet-engine recalculation tested 1,473 formula cells and an acquisition-price sensitivity scenario. This is not native Microsoft Excel desktop certification.
+
+For resource access, contact [books@metricscholar.com](mailto:books@metricscholar.com).

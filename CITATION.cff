@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite the versioned resource release once available."
+title: "Real Estate Investment Economics: Companion Resources"
+authors:
+  - family-names: Essilfie
+    given-names: Felix Larry
+version: 1.0-review
+repository-code: "https://github.com/FelixLarry7/real-estate-investment-economics-companion"

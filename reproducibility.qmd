@@ -1,0 +1,22 @@
+---
+title: "Reproducibility and verification"
+---
+
+The seven recovered computational modules were rerun on 1 December 2026. All 1,127 original numerical assertions passed.
+
+| Module | Assertions passed |
+|---|---:|
+| Part I | 50 |
+| Part II | 62 |
+| Part III | 118 |
+| Part IV | 123 |
+| Part V | 147 |
+| Part VI | 188 |
+| Part VII | 439 |
+| Total | 1,127 |
+
+These are internal numerical assertions, not an independent certification of empirical validity or every scientific claim.
+
+Download activation for the original models and datasets is pending upload and redistribution clearance. The same materials serve all three editions.
+
+A Zenodo DOI will be shown after archival registration.

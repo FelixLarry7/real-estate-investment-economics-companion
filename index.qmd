@@ -1,0 +1,26 @@
+---
+title: "Real Estate Investment Economics"
+subtitle: "Theory, Valuation, Finance, Risk, and Global Investment Strategy"
+---
+
+**Felix Larry Essilfie, PhD** | MetricScholar Press | First edition
+
+Welcome to the shared scholarly companion portal for the eBook, paperback and hardcover editions.
+
+## Start here
+
+- [Investor workbook and chapter map](workbook.qmd)
+- [Computational reproducibility and verification](reproducibility.qmd)
+- [Errata and version history](errata.qmd)
+
+## Resource availability
+
+The original investor workbook, seven Python calculation modules and source datasets are prepared for controlled reader distribution. Download links will be activated after the original resources are uploaded and redistribution permissions are confirmed. Instructor-only materials are not included in the public site.
+
+The examples include hypothetical teaching cases; do not treat them as observed market evidence or personalised investment advice.
+
+## Scholarly archive
+
+A persistent Zenodo DOI will be displayed after a versioned deposit is confirmed. This website does not yet claim a registered DOI.
+
+Contact: [books@metricscholar.com](mailto:books@metricscholar.com).
