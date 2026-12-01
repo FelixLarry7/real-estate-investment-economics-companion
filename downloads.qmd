@@ -1,0 +1,41 @@
+---
+title: "Reader downloads"
+---
+
+## First-edition companion bundle
+
+The prepared archive (5,997,931 bytes) contains:
+
+- Seven original Python calculation suites, associated datasets and numerical outputs.
+- Original nine-worksheet investor workbook in Excel format.
+- Computational execution records, reproducibility instructions and SHA-256 checksums.
+
+Instructor-only guides are not included. Observe the source-specific data permissions and distinguish synthetic teaching data from published historical observations.
+
+```{=html}
+<p id="download-status" role="status">The reader bundle has not yet been confirmed on the public server.</p>
+<p><a id="reader-download" class="btn btn-primary" href="resources/REIE_Companion_Reader_Bundle.zip" download hidden>Download complete reader bundle (6 MB)</a></p>
+<script>
+(async function(){
+  const status=document.getElementById('download-status');
+  const link=document.getElementById('reader-download');
+  try {
+    const result=await fetch(link.href,{method:'HEAD',cache:'no-store'});
+    if(result.ok && result.headers.get('content-length')==='5997931'){
+      link.hidden=false;
+      status.textContent='The versioned reader bundle is available. Verify its SHA-256 checksum after downloading.';
+    }
+  } catch(e) {}
+})();
+</script>
+```
+
+Expected SHA-256: `15c7440984e744aba8985f67346718a56c150007ac527c322964c8a2e0496e49`
+
+See [resource integrity manifest](resources/SHA256SUMS.txt).
+
+## How to use the files
+
+Extract the outer reader bundle. Open the investor workbook separately. Extract the original computational archive, read README-REPRODUCE.md and install the versions in requirements.txt. Run `python reproduce_models.py` from the extracted archive root. The retained execution record provides the 1 December 2026 verification date; the original runner's historical metadata date is not a new validation date.
+
+For access questions contact [books@metricscholar.com](mailto:books@metricscholar.com).

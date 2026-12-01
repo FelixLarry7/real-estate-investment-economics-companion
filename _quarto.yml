@@ -1,6 +1,12 @@
 project:
   type: website
   output-dir: _site
+  render:
+    - index.qmd
+    - downloads.qmd
+    - workbook.qmd
+    - reproducibility.qmd
+    - errata.qmd
   resources:
     - resources/
 website:
@@ -12,6 +18,8 @@ website:
     left:
       - href: index.qmd
         text: Home
+      - href: downloads.qmd
+        text: Downloads
       - href: workbook.qmd
         text: Investor workbook
       - href: reproducibility.qmd
