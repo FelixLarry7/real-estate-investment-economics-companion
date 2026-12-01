@@ -20,30 +20,48 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
       - uses: quarto-dev/quarto-actions/setup@v2
-      - name: Validate reader bundle if present
+      - name: Reconstruct and verify original reader files
         run: |
-          if test -f resources/REIE_Companion_Reader_Bundle.zip; then
-            cd resources
-            sha256sum -c SHA256SUMS.txt
-          else
-            echo "Reader bundle pending upload; publishing guidance only."
-          fi
+          set -eu
+          test "$(find _transfer -name 'reader-bundle.part-*' -type f | wc -l)" -eq 20
+          cat _transfer/reader-bundle.part-* > resources/REIE_Companion_Reader_Bundle.zip
+          test "$(wc -c < resources/REIE_Companion_Reader_Bundle.zip)" -eq 5997931
+          (cd resources && head -n 1 SHA256SUMS.txt | sha256sum -c -)
+          unzip -tq resources/REIE_Companion_Reader_Bundle.zip
+          tempdir="$(mktemp -d)"
+          unzip -q resources/REIE_Companion_Reader_Bundle.zip -d "$tempdir"
+          (cd "$tempdir" && sha256sum -c SHA256SUMS.txt)
+          for file in REIE_Reader_Computational_Resources.zip Real_Estate_Investment_Economics_Investor_Tools.xlsx Fresh_Model_Execution.json Reader_Archive_Independent_Rerun.log; do
+            cp "$tempdir/$file" resources/
+          done
+          (cd resources && sha256sum -c SHA256SUMS.txt)
+          unzip -tq resources/REIE_Reader_Computational_Resources.zip
+          unzip -tq resources/Real_Estate_Investment_Economics_Investor_Tools.xlsx
       - run: quarto render
+      - name: Verify rendered files
+        run: |
+          (cd _site/resources && sha256sum -c SHA256SUMS.txt)
+          for page in index.html downloads.html workbook.html reproducibility.html errata.html; do test -s "_site/$page"; done
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
       - uses: actions/deploy-pages@v4
         id: deployment
-      - name: Verify public reader pages and download if present
+      - name: Verify publicly downloadable reader resources
         env:
           SITE: ${{ steps.deployment.outputs.page_url }}
         run: |
           set -eu
+          mkdir -p /tmp/reie-public
           for page in index.html downloads.html workbook.html reproducibility.html errata.html; do
-            curl --fail --location --retry 6 --retry-all-errors --retry-delay 5 --silent --show-error "${SITE%/}/$page" -o "/tmp/$page"
-            test -s "/tmp/$page"
+            curl --fail --location --retry 6 --retry-all-errors --retry-delay 5 --silent --show-error "${SITE%/}/$page" -o "/tmp/reie-public/$page"
+            test -s "/tmp/reie-public/$page"
           done
-          if test -f resources/REIE_Companion_Reader_Bundle.zip; then
-            curl --fail --location --retry 6 --retry-all-errors --silent --show-error "${SITE%/}/resources/REIE_Companion_Reader_Bundle.zip" -o /tmp/REIE_Companion_Reader_Bundle.zip
-            (cd /tmp && sha256sum -c "$GITHUB_WORKSPACE/resources/SHA256SUMS.txt")
-          fi
+          for file in REIE_Companion_Reader_Bundle.zip REIE_Reader_Computational_Resources.zip Real_Estate_Investment_Economics_Investor_Tools.xlsx Fresh_Model_Execution.json Reader_Archive_Independent_Rerun.log SHA256SUMS.txt; do
+            curl --fail --location --retry 6 --retry-all-errors --retry-delay 5 --silent --show-error "${SITE%/}/resources/$file" -o "/tmp/reie-public/$file"
+          done
+          cmp /tmp/reie-public/SHA256SUMS.txt resources/SHA256SUMS.txt
+          (cd /tmp/reie-public && sha256sum -c "$GITHUB_WORKSPACE/resources/SHA256SUMS.txt")
+          grep -q 'resources/REIE_Companion_Reader_Bundle.zip' /tmp/reie-public/downloads.html
+          grep -q 'resources/Real_Estate_Investment_Economics_Investor_Tools.xlsx' /tmp/reie-public/downloads.html
+          echo "Public website and all five original downloadable files verified."

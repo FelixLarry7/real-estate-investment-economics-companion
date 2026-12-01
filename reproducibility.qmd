@@ -2,6 +2,8 @@
 title: "Reproducibility and verification"
 ---
 
+[Download the original computational archive](resources/REIE_Reader_Computational_Resources.zip){.btn .btn-primary}
+
 The seven recovered computational modules were rerun on 1 December 2026. All 1,127 original numerical assertions passed.
 
 | Module | Assertions passed |
@@ -17,6 +19,12 @@ The seven recovered computational modules were rerun on 1 December 2026. All 1,1
 
 These are internal numerical assertions, not an independent certification of empirical validity or every scientific claim.
 
-Download activation for the original models and datasets is pending upload and redistribution clearance. The same materials serve all three editions.
+## Verification records
+
+- [Fresh model execution record](resources/Fresh_Model_Execution.json)
+- [Independent reader-archive rerun log](resources/Reader_Archive_Independent_Rerun.log)
+- [SHA-256 file-integrity manifest](resources/SHA256SUMS.txt)
+
+The same materials serve all three editions. Extract the computational archive and follow its README and dependency instructions; consult the data notes before reuse.
 
 A Zenodo DOI will be shown after archival registration.

@@ -1,41 +1,35 @@
 ---
 title: "Reader downloads"
+subtitle: "First edition · Shared resources for all textbook editions"
 ---
 
-## First-edition companion bundle
+## Download the complete collection
 
-The prepared archive (5,997,931 bytes) contains:
+[Download complete reader bundle (ZIP, 6.00 MB)](resources/REIE_Companion_Reader_Bundle.zip){.btn .btn-primary}
 
-- Seven original Python calculation suites, associated datasets and numerical outputs.
-- Original nine-worksheet investor workbook in Excel format.
-- Computational execution records, reproducibility instructions and SHA-256 checksums.
+## Download individual resources
 
-Instructor-only guides are not included. Observe the source-specific data permissions and distinguish synthetic teaching data from published historical observations.
+| Resource | Format | Download |
+|---|---|---|
+| Original computational resources — seven modules, datasets, Python scripts, numerical outputs | ZIP | [Download (5.98 MB)](resources/REIE_Reader_Computational_Resources.zip) |
+| Original investor workbook — nine worksheets | XLSX | [Download (52.9 KB)](resources/Real_Estate_Investment_Economics_Investor_Tools.xlsx) |
+| Fresh computational execution evidence | JSON | [Download](resources/Fresh_Model_Execution.json) |
+| Independent reader-archive rerun record | LOG | [Download](resources/Reader_Archive_Independent_Rerun.log) |
+| File integrity manifest | TXT | [Download SHA-256 checksums](resources/SHA256SUMS.txt) |
 
-```{=html}
-<p id="download-status" role="status">The reader bundle has not yet been confirmed on the public server.</p>
-<p><a id="reader-download" class="btn btn-primary" href="resources/REIE_Companion_Reader_Bundle.zip" download hidden>Download complete reader bundle (6 MB)</a></p>
-<script>
-(async function(){
-  const status=document.getElementById('download-status');
-  const link=document.getElementById('reader-download');
-  try {
-    const result=await fetch(link.href,{method:'HEAD',cache:'no-store'});
-    if(result.ok && result.headers.get('content-length')==='5997931'){
-      link.hidden=false;
-      status.textContent='The versioned reader bundle is available. Verify its SHA-256 checksum after downloading.';
-    }
-  } catch(e) {}
-})();
-</script>
-```
+## Getting started
 
-Expected SHA-256: `15c7440984e744aba8985f67346718a56c150007ac527c322964c8a2e0496e49`
+1. Download the complete ZIP or choose the individual resource you need.
+2. Extract the computational archive. Read its README-REPRODUCE.md and source-specific data notes.
+3. Install the documented Python dependencies using requirements.txt. From the extracted directory, run `python reproduce_models.py`.
+4. Open the Excel workbook separately and follow the ReadMe worksheet. Retain an unchanged original and use a working copy for sensitivity analysis.
 
-See [resource integrity manifest](resources/SHA256SUMS.txt).
+The original runner contains historical execution-date metadata; refer to the supplied fresh execution evidence for the 1 December 2026 rerun. The archives have been preserved without alteration, including their original provisional release notes; the publisher has now authorized reader distribution. This does not grant additional rights to third-party materials.
 
-## How to use the files
+## Integrity and academic use
 
-Extract the outer reader bundle. Open the investor workbook separately. Extract the original computational archive, read README-REPRODUCE.md and install the versions in requirements.txt. Run `python reproduce_models.py` from the extracted archive root. The retained execution record provides the 1 December 2026 verification date; the original runner's historical metadata date is not a new validation date.
+The publishing workflow verifies the full archive SHA-256 before rendering, checks the extracted resources against their original checksums and downloads the published files again to compare their SHA-256 hashes.
+
+The companion collection is intended for study and reproducibility. Instructor-only resources are excluded. Cite the textbook and the original data providers as appropriate. Zenodo DOI registration is not yet complete.
 
 For access questions contact [books@metricscholar.com](mailto:books@metricscholar.com).

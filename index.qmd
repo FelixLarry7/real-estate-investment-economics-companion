@@ -5,21 +5,31 @@ subtitle: "Theory, Valuation, Finance, Risk, and Global Investment Strategy"
 
 **Felix Larry Essilfie, PhD** | MetricScholar Press | First edition
 
-The official companion portal for readers of the eBook, paperback and hardcover editions.
+Official companion portal for the eBook, paperback and hardcover editions.
 
-## Reader resources
+## Download the companion resources
 
-- [Computational archive and downloads](downloads.qmd)
+::: {.callout-tip appearance="simple"}
+### Complete first-edition reader bundle
+
+[Download all companion resources — ZIP (6 MB)](resources/REIE_Companion_Reader_Bundle.zip){.btn .btn-primary}
+
+One archive containing the seven original computational modules, supporting datasets, numerical outputs, reproducibility documentation, and the nine-worksheet Excel investor workbook.
+:::
+
+- [Computational resources — Python, datasets and outputs](resources/REIE_Reader_Computational_Resources.zip)
+- [Excel investor workbook](resources/Real_Estate_Investment_Economics_Investor_Tools.xlsx)
+- [Download instructions, checksums and verification records](downloads.qmd)
 - [Investor workbook and chapter map](workbook.qmd)
 - [Computational reproducibility and verification](reproducibility.qmd)
 - [Errata and version history](errata.qmd)
 
-The original reader bundle contains the seven computational modules, their supporting data and verification records, and the nine-worksheet investor workbook. The download page displays its availability. Instructor-only materials remain separate.
+## Responsible use
 
-The examples include hypothetical teaching cases. Do not treat them as observed market evidence or personalised investment advice.
+These resources are distributed for reader study and reproducibility under the publisher's authorization. The original archives are preserved byte-for-byte. Observe the source-specific data notes and third-party permissions; synthetic teaching cases are not observed market evidence or investment advice. Instructor-only materials remain separate.
 
 ## Scholarly archive
 
-A persistent Zenodo DOI will be displayed after a versioned deposit is confirmed. This website does not yet claim a registered DOI.
+A persistent Zenodo DOI will be displayed after a versioned deposit is confirmed. No DOI is claimed at this stage.
 
 Contact: [books@metricscholar.com](mailto:books@metricscholar.com).

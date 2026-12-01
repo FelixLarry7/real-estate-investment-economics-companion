@@ -2,7 +2,7 @@
 title: "Investor workbook"
 ---
 
-The original investor workbook is prepared for reader distribution. Public download activation is pending.
+[Download the original investor workbook (XLSX)](resources/Real_Estate_Investment_Economics_Investor_Tools.xlsx){.btn .btn-primary}
 
 | Worksheet | Function | Reading map |
 |---|---|---|
@@ -20,4 +20,4 @@ Open ReadMe, save a working copy, and change only indicated inputs. The Chapter 
 
 The publisher's recorded ChatGPT spreadsheet-engine recalculation tested 1,473 formula cells and an acquisition-price sensitivity scenario. This is not native Microsoft Excel desktop certification.
 
-For resource access, contact [books@metricscholar.com](mailto:books@metricscholar.com).
+[Return to all reader resources](downloads.qmd).
